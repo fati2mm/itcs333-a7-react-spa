@@ -7,3 +7,4 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     <App />
   </React.StrictMode>
 );
+if (import.meta.env.DEV) await import('./mocks/devApi.js');
